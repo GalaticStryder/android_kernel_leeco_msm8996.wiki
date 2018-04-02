@@ -2,6 +2,4 @@
 
 ## Table of Contents
 
-
-2. dadasdsa
-3. sadassa
+1. [Branches](https://github.com/GalaticStryder/android_kernel_leeco_msm8996/wiki/Branches)
