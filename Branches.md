@@ -13,3 +13,5 @@ This branch was used on AOSPA (Paranoid Android) 7.x for the Le Pro3 and only su
 This branch is now the current mainline branch of all Lambda Kernel development, it's still in early stage but should fill the hiatus from absent OEM releases just fine.
 
 In theory, it should work on LineageOS 14.1 and even AOSPA 7.x due to the LA.UM Kernel base but we are not going to allow that kind of "upgrade" due to the potential incompatibility with userspace in those mentioned versions.
+
+Compilation on this branch can be either inline with _LineageOS 15.1_ via _lunch_ and _make bootimage_ commands which will create a boot.img as the result to be written to device's boot partition or out-of-the-tree which demands a cross-compiler and the AnyKernel2 utility to avoid dealing with ramdisk manually, this last method is the default one for recovery based installation as it preserves ramdisk modifications.
