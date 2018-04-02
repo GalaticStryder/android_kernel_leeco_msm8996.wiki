@@ -10,7 +10,7 @@ This branch is specially designed as an OEM Kernel replacement – you read it c
 
 #### [nougat-mr2](https://github.com/GalaticStryder/android_kernel_leeco_msm8996/tree/nougat-mr2)
 
-This branch was used on AOSPA (Paranoid Android) 7.x for the Le Pro3 and only supports that device, it has reached _end-of-life_ as of now and shall not receive any updates whatsoever.
+This branch was officially used on AOSPA (Paranoid Android) 7.x for the Le Pro3 and only supports that device, it has reached _end-of-life_ as of now and shall not receive any updates whatsoever. Most of the current development is still intimately linked to this branch, it serves now as a good reference for changes at least.
 
 **Compilation** on this branch can be either inline with _AOSPA_ via _lunch_ and _make bootimage_ commands which will create a boot.img as the result to be written to device's boot partition or _out-of-the-tree_ which demands a cross-compiler and the AnyKernel2 utility to avoid dealing with ramdisk manually, this last method is the default one for recovery based installation as it preserves ramdisk modifications.
 
