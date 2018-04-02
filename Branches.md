@@ -1,6 +1,4 @@
-There are three currently maintained branches that match our compilation script: _lambda-reborn_, _nougat-mr2_ and _lineage-15.1_. All others are peripherical branches with a mix of fixes, features, and obsession.
-
-### Targets:
+There are three currently maintained branches that match our compilation script: **lambda-reborn**, **nougat-mr2** and **lineage-15.1**. All others are _peripherical branches_ with a mix of fixes, features, and obsession.
 
 #### [lambda-reborn](https://github.com/GalaticStryder/android_kernel_leeco_msm8996/tree/lambda-reborn)
 
@@ -22,4 +20,6 @@ In theory, it should work on LineageOS 14.1 and even AOSPA 7.x due to the LA.UM 
 
 **Compilation** on this branch can be either inline with _LineageOS 15.1_ via _lunch_ and _make bootimage_ commands which will create a boot.img as the result to be written to device's boot partition or _out-of-the-tree_ which demands a cross-compiler and the AnyKernel2 utility to avoid dealing with ramdisk manually, this last method is the default one for recovery based installation as it preserves ramdisk modifications.
 
-Read more about **compilation** on the specific page.
+---
+
+Read more about **[compilation](https://github.com/GalaticStryder/android_kernel_leeco_msm8996/wiki/Compilation)** on the specific page.
